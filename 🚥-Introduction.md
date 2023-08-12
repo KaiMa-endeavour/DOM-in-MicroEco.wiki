@@ -1,4 +1,4 @@
-## 🚥 **Filtration**
+# **Filtration**
 
 1. Duplicate molecules are removed based on the principle of minimum mass error.
 2. Molecules containing C13 atoms are eliminated.
@@ -8,7 +8,7 @@
     - The number of N atoms must not surpass the number of C atoms.
 4. Setting the range of mass, oxygen-to-carbon ratio (O/C) and hydrogen-to-carbon ratio (H/C).
 
-## 🚇**Calculation**
+# **Calculation**
 
 ### Molecule-based
 Double bond equivalence (DBE), oxygen subtracted double bond equivalence (DBE<sub>O</sub>), AI, AI<sub>mod</sub>, O/C, H/C, N/C, P/C, N/P, P/N, nominal oxidation state of carbon (NOSC), standard Gibb’s Free Energy of carbon oxidation (GFE), polarity index (PI), theoretical mass of excimer ion (TheoMass), kendrick mass defect<SUB>CH<SUB>2</SUB></SUB> (KMD-CH2), KMD-CO2, KMD-H2, KMD-O2, KMD-OH, KMD-CHO, KMD-H2O, KMD-OCH2 and KMD-C6H4O.
@@ -50,3 +50,4 @@ $$  \overline{DBE}=\sum_{i=1}^N\frac{DBE_1\times RI_1 + DBE_2\times RI_2 + \cdot
 
 where *RI*: relative intensity of molecules, *N*: the total number of molecules in the sample.
 
+# 
