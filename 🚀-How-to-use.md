@@ -1,5 +1,4 @@
-
-
+# Usage
 ```
 usage: FtmsAnalysis [-h] -i INPUT_FILES [INPUT_FILES ...] -o OUTPUT_DIR [-f FMT] [--adduct ADDUCT] [--table_headers TABLE_HEADERS TABLE_HEADERS TABLE_HEADERS]
                     [--sample_names SAMPLE_NAMES [SAMPLE_NAMES ...]] [--skip_atomic_check] [--mass_range MASS_RANGE MASS_RANGE] [--OC_range OC_RANGE OC_RANGE] 
@@ -44,7 +43,8 @@ Molecular transformation:
                         The error between the pathways and the database for molecular transformation. The option is valid if TRANS_DB is not None. [1e-05]
 ```
 
-Example for using FtmsAnalysis:
+# Example for using FtmsAnalysis
+
 ```
 ./FtmsAnalysis -i ./02.CSV_files/*CShOut.csv -o ./03.output_files/
 ```
