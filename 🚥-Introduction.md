@@ -10,7 +10,7 @@
 
 # **Calculation**
 
-### Molecule-based
+## Molecule-based
 Double bond equivalence (DBE), oxygen subtracted double bond equivalence (DBE<sub>O</sub>), AI, AI<sub>mod</sub>, O/C, H/C, N/C, P/C, N/P, P/N, nominal oxidation state of carbon (NOSC), standard Gibb’s Free Energy of carbon oxidation (GFE), polarity index (PI), theoretical mass of excimer ion (TheoMass), kendrick mass defect<SUB>CH<SUB>2</SUB></SUB> (KMD-CH2), KMD-CO2, KMD-H2, KMD-O2, KMD-OH, KMD-CHO, KMD-H2O, KMD-OCH2 and KMD-C6H4O.
 
 $$  DBE=1+\frac{2\times C-H+N+P}{2}  $$
@@ -35,7 +35,7 @@ where $radio=\frac{14}{14.01565}$ for CH2, $radio=\frac{44}{43.98983}$ for CO2, 
 
 The carbon use efficiency (Ymet) are calculated by the method provided by [Send et al., (2020)](https://github.com/hyunseobsong/lambda).
 
-### Samples-based
+## Samples-based
 Molecular lability boundary: 
 
 $$  MLB_l=\frac{N_{H/C≥1.5}}{N}  $$
@@ -50,4 +50,53 @@ $$  \overline{DBE}=\sum_{i=1}^N\frac{DBE_1\times RI_1 + DBE_2\times RI_2 + \cdot
 
 where *RI*: relative intensity of molecules, *N*: the total number of molecules in the sample.
 
-# 
+# **Taxonomy**
+
+  ## Outline
+  |Groups|AImod|H/C|N|
+  |:--:|:--:|:--:|:--:|
+  |Polycyclic aromatics (PAs)|[0.67, ~]|-|-|
+  |Polyphenols and polycyclic aromatics with aliphatic chains (PPAs)|[0.5, 0.67)|-|-|
+  |Phenolic and highly unsaturated/aromatic compounds (PUCs)|[0, 0.5)|[0, 1.5)|-|
+  |Unsaturated aliphatics and aromatics with aliphatic chains (UAAs)|[0, 0.5)|[1.5, 2.0)|0|
+  |Saturated fatty, sulfonic acids and carbohydrates (SSCs)|[0, 0.5)|[2, ~]|-|
+  |N-containing compounds (N_Ccs)|[0, 0.5)|[1.5, 2.0)|1|
+
+  ## Specifics
+  |Groups|O/C|H/C|N/C|P/C|N|P|AImod|
+  |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+  |Lipid-like|[0, 0.3)|[1.5, 2.3]|[0, 0.04]|[0, 0.03]|-|-|-
+  |Protein-like|[0.3, 0.52)|[1.5, 2.2]|[0.178, 0.44]|[0, 06]|-|-|-|
+  |Amino sugar-like|[0.52, 0.7)|[1.5, 2.2]|[0.07, 0.182]|[0, 0.167]|-|-|-|
+  |Carbohydrate-like|[0.7, 1.2]|[1.5, 2.4]|0|0|0|0|-|
+  |Aliphatic-like*|-|[1.5, 2.2]|-|-|-|-|-|
+  |Condensed aromatic-like|-|[0, 1.25)|-|-|-|-|[0.67, ~]
+  |Polyphenol-like|-|[0, 1.5)|-|-|-|-|[0.5, 0.67)|
+  |Highly unsaturated and phenolic-like|[0, 0.1)|[0.7, 1.5)|-|-|-|-|[0, 0.5)|
+  |Lignin-like|[0.1, 0.67)|[0.6, 1.5)|-|-|-|-|[0, 0.5)|
+  |Tannin-like|[0.67, 1.2)|[0.5, 1.5)|-|-|-|-|[0, 0.5)|
+    
+  Explanation: 
+
+  "-": no limitation. 
+
+  *: Aliphatic-like refers to molecules that are not lipid-like, protein-like, amino sugar-like and carbohydrate-like and meet 1.5 ≤ H/C ≤ 2.2.
+
+  ## MSCC
+  ![](https://github.com/KaiMa-endeavour/DOM-in-MicroEco/blob/main/images/MSCC.png)
+
+  Please see [Rivas-Ubach et al., (2018)](https://pubs.acs.org/doi/full/10.1021/acs.analchem.8b00529).
+
+  ## Carboxyl-rich alicyclic molecule (CRAM)
+  |Group|DBE/C|DBE/H|DBE/O|
+  |:--:|:--:|:--:|:--:|
+  |CRAM|[0.30, 0.68]|[0.20, 0.95]|[0.77, 1.75]|
+
+  Please see [Hertkorn et al., (2006)](https://www.sciencedirect.com/science/article/pii/S0016703706001268)
+
+  ## Island of stability (IOS)
+  |Group|H/C|O/C|Mass|
+  |:--:|:--:|:--:|:--:|
+  |IOS|[1.04, 1.30]|[0.42, 0.62]|[332, 388]∪[446, 548]|
+
+  Please see [Lechtenfeld et al., (2014)](https://www.sciencedirect.com/science/article/pii/S0016703713006480)
