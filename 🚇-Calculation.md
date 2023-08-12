@@ -1,5 +1,5 @@
 
-## Molecule-based: 
+## Molecule-based
 Double bond equivalence (DBE), oxygen subtracted double bond equivalence (DBE<sub>O</sub>), AI, AI<sub>mod</sub>, O/C, H/C, N/C, P/C, N/P, P/N, nominal oxidation state of carbon (NOSC), standard Gibb’s Free Energy of carbon oxidation (GFE), polarity index (PI), theoretical mass of excimer ion (TheoMass), kendrick mass defect<SUB>CH<SUB>2</SUB></SUB> (KMD-CH2), KMD-CO2, KMD-H2, KMD-O2, KMD-OH, KMD-CHO, KMD-H2O, KMD-OCH2 and KMD-C6H4O.
 
 $$  DBE=1+\frac{2\times C-H+N+P}{2}  $$
@@ -24,7 +24,7 @@ where $radio=\frac{14}{14.01565}$ for CH2, $radio=\frac{44}{43.98983}$ for CO2, 
 
 The carbon use efficiency (Ymet) are calculated by the method provided by [Send et al., (2020)](https://github.com/hyunseobsong/lambda).
 
-## Samples-based: 
+## Samples-based
 Molecular lability boundary: 
 
 $$  MLB_l=\frac{N_{H/C≥1.5}}{N}  $$
